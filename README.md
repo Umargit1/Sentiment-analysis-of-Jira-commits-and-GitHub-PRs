@@ -22,7 +22,7 @@ To make the analysis easily accessible, these core workflows have been uploaded 
 
 Code Review related Notebook of SEntiMoji: SEntiMoji_Notebook_Kaiaulu_PR_Analysis.ipynb
 
-JIRA related Notebook of SEntiMoji:
+JIRA related Notebook of SEntiMoji: 
 
 SEntiMoji_Notebook_Jira_Analysis.ipynb
 
