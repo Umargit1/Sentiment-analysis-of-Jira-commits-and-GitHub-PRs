@@ -1,36 +1,58 @@
-OSS Sentiment & Social Network Analysis
-🎯 Overall Goal
-This research project aims to analyze open-source software (OSS) projects to uncover the relationships between developer communication patterns (sentiment and emotion), social network structures, and organizational anti-patterns (social smells).
+# OSS Sentiment & Social Network Analysis
 
-Ultimately, the goal is to understand how these socio-technical factors impact project success and health, evaluated through metrics such as bug rates, bug resolution time, and feature velocity. The analysis pipeline utilizes the Kaiaulu toolkit.
+## 🎯 Overall Goal
 
-📊 Target Projects
-We are collecting and processing JIRA and code review data for the following prominent Apache projects:
+This research project analyzes open-source software (OSS) projects to uncover the relationships between developer communication patterns (sentiment and emotion), social network structures, and organizational anti-patterns (social smells).
 
-Kafka, HBase, Camel, Flink, NiFi, Solr, and Ignite
-💻 Sentiment Analysis & Interactive Colab Notebooks
-For the sentiment analysis phase of this research, we utilize the SEntiMoji framework. We trained the models directly on the datasets provided within the SEntiMoji repo.
+Ultimately, the goal is to understand how these socio-technical factors impact project success and health, evaluated through metrics such as bug rates, bug resolution time, and feature velocity. The analysis pipeline uses the [Kaiaulu](https://github.com/sailuh/kaiaulu) toolkit.
 
-After training, We performed sentiment analysis testing across distinct datasets downloaded via Kaiaulu:
+## 📊 Target Projects
 
-JIRA related Model of SEntiMoji (Trained on JIRA.txt):
-Tested on the Kaiaulu issue comments dataset, which I downloaded using download_github_issue_comments.Rmd.
-Also applied to the Kafka JIRA comments dataset, downloaded using download_jira_issues.Rmd.
-Code Review Model of SEntiMoji (Notebook 1):
-Tested on Pull Request (PR) comments from the Kaiaulu repository, which I downloaded using download_github_pull_request_comments.Rmd.
-To make the analysis easily accessible, these core workflows have been uploaded as interactive Google Colab notebooks. By cloning and running these Colab notebooks, you can:
+We are collecting and processing JIRA and code review data for the following Apache projects:
 
-Code Review related Notebook of SEntiMoji: SEntiMoji_Notebook_Kaiaulu_PR_Analysis.ipynb
+- Kafka
+- HBase
+- Camel
+- Flink
+- NiFi
+- Solr
+- Ignite
 
-JIRA related Notebook of SEntiMoji: 
+## 💻 Sentiment Analysis & Interactive Colab Notebooks
 
-SEntiMoji_Notebook_Jira_Analysis.ipynb
+For the sentiment analysis phase, we use the [SEntiMoji](https://github.com/SEntiMoji/SEntiMoji) framework. The models were trained directly on the datasets provided in the SEntiMoji repository.
 
-Test the sentiment analysis pipeline using the custom-trained SEntiMoji models.
-Automatically generate and view bar graphs of the sentiment distributions (0/1 polarities) for a clear visual understanding of the project data.
-All necessary environment setups and dependency installations are handled seamlessly within the notebook cells.
+After training, we tested the models on datasets downloaded via Kaiaulu:
 
-🔗 Key Links & Deliverables
-Published Sentiment Networks (RPubs)
-Kaiaulu Core Network: View on RPubs
-Kafka Project Network: View on RPubs
+### JIRA Model (trained on `JIRA.txt`)
+
+- Tested on the Kaiaulu issue comments dataset, downloaded using `download_github_issue_comments.Rmd`.
+- Also applied to the Kafka JIRA comments dataset, downloaded using `download_jira_issues.Rmd`.
+
+### Code Review Model
+
+- Tested on Pull Request (PR) comments from the Kaiaulu repository, downloaded using `download_github_pull_request_comments.Rmd`.
+
+### Colab Notebooks
+
+The core workflows are available as interactive Google Colab notebooks:
+
+| Notebook | Description |
+|----------|-------------|
+| `SEntiMoji_Notebook_Kaiaulu_PR_Analysis.ipynb` | Code review model: sentiment analysis of Kaiaulu PR comments |
+| `sentimoji_Notebook_Jira_Analysis.ipynb` | JIRA model: sentiment analysis of JIRA comments |
+| `sentimoji_Notebook_Jira_Analysis.py` | Python script version of the JIRA analysis notebook |
+
+By cloning and running these notebooks, you can:
+
+- Test the sentiment analysis pipeline using the custom-trained SEntiMoji models.
+- Automatically generate bar graphs of the sentiment distributions (0/1 polarities) for a clear visual understanding of the project data.
+
+All environment setup and dependency installation is handled within the notebook cells.
+
+## 🔗 Key Links & Deliverables
+
+### Published Sentiment Networks (RPubs)
+
+- **Kaiaulu Core Network:** [View on RPubs](https://rpubs.com/Umar-Mazhar/1445719)
+- **Kafka Project Network:** [View on RPubs](https://rpubs.com/Umar-Mazhar/1445857)
